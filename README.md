@@ -1,9 +1,9 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/lincheng-tree-banner-20261217.svg" alt="LinCheng — Personal Portfolio" width="100%" />
   <p>
-    <a href="https://github.com/BangCun555?tab=repositories">作品项目</a>
+    <a href="https://github.com/BangCun555?tab=repositories">PROJECTS</a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/BangCun555/Christmas-Snow-Town">正在制作</a>
+    <a href="https://github.com/BangCun555/Christmas-Snow-Town">CURRENT BUILD</a>
   </p>
 </div>
 
@@ -11,18 +11,33 @@
 
 <div align="center">
 
-## 你好，我是 LinCheng。
+### LINCHENG
+**独立开发 · 游戏制作 · AI 辅助编程**
 
-喜欢做软件、研究游戏，也喜欢把一个想法从零变成能运行、能体验的作品。
+把想法做成可以运行、可以体验的作品。
 
 </div>
 
-### 关于我
+---
 
-我平时挺喜欢折腾这些东西的。做网页、做小游戏，很多东西都是边学边做，遇到问题就自己慢慢改。能把脑子里的想法真的做出来，我就觉得挺有意思。
+### About
 
-### 作品
+我喜欢从一个简单的想法开始，逐步完成设计、开发和调整。平时会做网页和小游戏，也会尝试用 AI 工具辅助编程、整理工作流程。
 
-**[Christmas Snow Town ↗](https://github.com/BangCun555/Christmas-Snow-Town)**
+比起堆砌概念，我更在意作品能不能真正运行，以及细节是否足够好。
 
-一款使用 HTML5 制作的小游戏，支持手机、平板和电脑。
+### Selected work
+
+**[Christmas Snow Town](https://github.com/BangCun555/Christmas-Snow-Town)**
+
+一款 HTML5 小游戏，适配手机、平板与桌面设备。
+
+### Focus
+
+`HTML5` · `Web` · `Game Development` · `AI-assisted Coding`
+
+---
+
+<div align="center">
+  <sub>Build, learn, refine.</sub>
+</div>
