@@ -1,43 +1,38 @@
-<p align="center">
-  <img src="assets/profile-banner.svg" alt="LinCheng — Games, Code, Creation" width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/BangCun555?tab=repositories">PROJECTS</a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town">LATEST WORK</a>
-</p>
+<div align="center">
+  <img src="assets/profile-banner.svg" alt="LinCheng — Personal Portfolio" width="100%" />
+  <p>
+    <a href="https://github.com/BangCun555?tab=repositories">作品项目</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/BangCun555/Christmas-Snow-Town">正在制作</a>
+  </p>
+</div>
 
 ---
 
-### 01 / About
+<div align="center">
 
-你好，我是 **LinCheng**。
+## 你好，我是 LinCheng。
 
-喜欢研究电脑、软件和游戏，也喜欢把脑子里的点子做成实际的东西。平时会写网页、做小工具、尝试游戏开发，也会剪辑视频。
+喜欢做软件、研究游戏，也喜欢把一个想法从零变成能运行、能体验的作品。
 
-### 02 / Things I Do
+</div>
 
-| 方向 | 内容 |
-|:--|:--|
-| **开发** | 网页、小工具、简单应用 |
-| **游戏** | 玩法设计、独立游戏尝试 |
-| **创作** | 视频剪辑、内容制作 |
-| **探索** | 新软件、新技术和各种有趣的想法 |
+### 关于我
 
-### 03 / Toolkit
+平时会尝试网页开发、小工具和游戏制作，也做视频剪辑与数字内容创作。比起只停留在想法里，我更喜欢亲手把它实现出来。
 
-**HTML**　 **CSS**　 **JavaScript**　 **GitHub**　 **ChatGPT**　 **Claude**
+### 作品
 
-### 04 / Selected Project
+**[Christmas Snow Town ↗](https://github.com/BangCun555/Christmas-Snow-Town)**
 
-<p>
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town"><strong>🎮 Christmas Snow Town ↗</strong></a><br/>
-  一款支持手机、平板和电脑游玩的 HTML5 小游戏。
-</p>
+一款使用 HTML5 制作的小游戏，支持手机、平板和电脑。
+
+### 常用工具
+
+HTML · CSS · JavaScript · GitHub · ChatGPT · Claude
 
 ---
 
 <p align="center">
-  <sub>STAY CURIOUS · KEEP BUILDING</sub>
+  <sub>MADE WITH CURIOSITY.</sub>
 </p>
