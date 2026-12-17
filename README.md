@@ -12,13 +12,13 @@
       <h2>你好，我是 LinCheng。</h2>
       我喜欢把想法变成真正能运行的东西。从网页、小型软件到游戏原型，我通常会自己研究、动手实现，再一点点打磨体验。
       <br/><br/>
-      我也会使用 AI 工具辅助开发，把它们融入实际的制作流程，而不只是停留在概念上。
+      我乐于探索和运用新的工具与技术，把它们融入实际开发流程，让想法更快落地。
     </td>
     <td width="38%" valign="top">
       <h3>领域 / FOCUS</h3>
       <p><code>WEB DEVELOPMENT</code></p>
       <p><code>GAME PROTOTYPING</code></p>
-      <p><code>AI-ASSISTED CODING</code></p>
+      <p><code>RAPID PROTOTYPING</code></p>
       <p><code>WORKFLOW AUTOMATION</code></p>
     </td>
   </tr>
