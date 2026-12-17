@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center">\n  <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/profile-tree.svg" width="100%" alt="LinCheng profile cover" />\n</div>\n\n<div align="center">
 <p>
     <a href="https://github.com/BangCun555?tab=repositories">PROJECTS</a>
     &nbsp;·&nbsp;
