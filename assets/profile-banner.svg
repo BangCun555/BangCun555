@@ -1,44 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
   <defs>
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fbfbfd"/>
-      <stop offset="1" stop-color="#eceef3"/>
-    </linearGradient>
-    <radialGradient id="orb" cx="35%" cy="28%" r="75%">
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#ffffff"/>
-      <stop offset=".28" stop-color="#dce7f4"/>
-      <stop offset=".62" stop-color="#b8c7dc"/>
-      <stop offset="1" stop-color="#d9d8e8"/>
-    </radialGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
-      <stop offset=".48" stop-color="#ffffff" stop-opacity=".12"/>
-      <stop offset="1" stop-color="#8d9bb8" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#f5f5f7"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#9db7d8"/>
-      <stop offset="1" stop-color="#c2b8dc"/>
+    <linearGradient id="number" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5e5e9"/>
+      <stop offset="1" stop-color="#f1f1f4"/>
     </linearGradient>
   </defs>
-
-  <rect width="1200" height="360" rx="26" fill="url(#background)"/>
-  <path d="M0 292H1200" stroke="#d9dce3" stroke-width="1"/>
-  <path d="M0 293H420" stroke="url(#accent)" stroke-width="2"/>
-
-  <g opacity=".9">
-    <circle cx="940" cy="174" r="139" fill="url(#orb)"/>
-    <circle cx="940" cy="174" r="139" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".82" stroke-width="1.5"/>
-    <ellipse cx="902" cy="118" rx="64" ry="28" transform="rotate(-29 902 118)" fill="#ffffff" opacity=".42"/>
-    <path d="M822 207C858 274 958 298 1031 236" fill="none" stroke="#ffffff" stroke-opacity=".72" stroke-width="2"/>
-    <circle cx="940" cy="174" r="160" fill="none" stroke="#c9ced9" stroke-opacity=".62" stroke-width="1"/>
-    <circle cx="940" cy="174" r="178" fill="none" stroke="#d8dbe3" stroke-opacity=".65" stroke-width="1" stroke-dasharray="2 8"/>
-    <circle cx="1089" cy="118" r="5" fill="#a9b9d2"/>
-    <circle cx="786" cy="249" r="3" fill="#bdb6d5"/>
-  </g>
-
-  <text x="82" y="82" fill="#858b98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="3.5">PERSONAL PORTFOLIO</text>
-  <text x="78" y="174" fill="#17181c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="76" font-weight="650" letter-spacing="-2">LinCheng</text>
-  <text x="83" y="218" fill="#555b66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="23" font-weight="400">把想法，做成现实。</text>
-  <text x="83" y="257" fill="#8a909b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" letter-spacing="2.6">GAMES  /  CODE  /  CREATION</text>
-  <rect x="83" y="278" width="42" height="2" rx="1" fill="#a7b8d1"/>
+  <rect width="1200" height="360" rx="22" fill="url(#paper)"/>
+  <path d="M72 54H1128" stroke="#e7e7eb" stroke-width="1"/>
+  <path d="M72 306H1128" stroke="#e7e7eb" stroke-width="1"/>
+  <text x="80" y="91" fill="#86868b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="3">INDEPENDENT CREATOR</text>
+  <text x="72" y="205" fill="#1d1d1f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="88" font-weight="650" letter-spacing="-4">LinCheng</text>
+  <text x="80" y="250" fill="#6e6e73" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="400">做点有意思的东西。</text>
+  <text x="80" y="282" fill="#9a9aa0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" letter-spacing="2.8">DESIGN  ·  CODE  ·  PLAY</text>
+  <text x="1115" y="254" text-anchor="end" fill="url(#number)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="210" font-weight="700" letter-spacing="-14">L.</text>
+  <text x="1120" y="91" text-anchor="end" fill="#a1a1a6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="12" letter-spacing="2">EST. 2026</text>
 </svg>
