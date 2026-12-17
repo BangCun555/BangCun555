@@ -1,14 +1,16 @@
 <div align="center">
 
-# LINCHENG
+  <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/profile-cover.svg" alt="BangCun555 — Code, Create, Share" width="100%" />
 
-**Independent Developer · Digital Builder**
+  <p>
+    <a href="https://github.com/BangCun555?tab=repositories">PROJECTS</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/BangCun555/Christmas-Snow-Town">FEATURED GAME</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/BangCun555">GITHUB</a>
+  </p>
 
-把想法做成真正能运行的产品。
-
-[Projects](https://github.com/BangCun555?tab=repositories)　·　[Featured Game](https://github.com/BangCun555/Christmas-Snow-Town)　·　[GitHub](https://github.com/BangCun555)
-
-<sub>SOFTWARE / WEB / GAME PROTOTYPES / AUTOMATION</sub>
+  <sub>INDEPENDENT DEVELOPER · DIGITAL BUILDER</sub>
 
 </div>
 
