@@ -1,57 +1,70 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/profile-hero-20261217.svg" alt="LINCHENG — Personal Developer Profile" width="100%" />
+  <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/engineer-portfolio-20261217.svg" alt="LINCHENG — Developer Portfolio" width="100%" />
   <br/>
-  <a href="https://github.com/BangCun555?tab=repositories">PROJECTS</a>　·　<a href="https://github.com/BangCun555/Christmas-Snow-Town">FEATURED BUILD</a>　·　<a href="https://github.com/BangCun555">GITHUB</a>
+  <a href="https://github.com/BangCun555?tab=repositories">REPOSITORIES</a>　/　<a href="https://github.com/BangCun555/Christmas-Snow-Town">FEATURED PROJECT</a>
 </div>
 
 <br/>
 
-<div align="center">
-
-## 独立开发 · 游戏制作 · AI 辅助编程
-
-把想法变成真正能运行、能体验的作品。
-
-</div>
-
----
-
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>ABOUT</h3>
-      我喜欢从一个想法开始，逐步完成设计、开发和调整。平时会做网页和小游戏，也会尝试用 AI 工具辅助编程、整理工作流程。
+    <td width="62%" valign="top">
+      <h2>你好，我是 LinCheng。</h2>
+      我喜欢把想法变成真正能运行的东西。从网页、小型软件到游戏原型，我通常会自己研究、动手实现，再一点点打磨体验。
       <br/><br/>
-      比起堆砌概念，我更在意作品能不能真正运行，以及细节是否足够好。
+      我也会使用 AI 工具辅助开发，把它们融入实际的制作流程，而不只是停留在概念上。
     </td>
-    <td width="50%" valign="top">
-      <h3>FOCUS</h3>
-      <p>
-        <code>HTML5</code>　<code>Web</code><br/><br/>
-        <code>Game Development</code><br/><br/>
-        <code>AI-assisted Coding</code><br/><br/>
-        <code>Creative Tools</code>
-      </p>
+    <td width="38%" valign="top">
+      <h3>领域 / FOCUS</h3>
+      <p><code>WEB DEVELOPMENT</code></p>
+      <p><code>GAME PROTOTYPING</code></p>
+      <p><code>AI-ASSISTED CODING</code></p>
+      <p><code>WORKFLOW AUTOMATION</code></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## SELECTED PROJECT
+## 01 / FEATURED BUILD
 
 <table>
   <tr>
-    <td width="100%" valign="middle">
-      <h3><a href="https://github.com/BangCun555/Christmas-Snow-Town">Christmas Snow Town ↗</a></h3>
-      一款 HTML5 小游戏，支持手机、平板与桌面设备。包含回合制生存、成长选择与逐步提升的挑战。
+    <td width="100%" valign="top">
+      <h3>🎄 <a href="https://github.com/BangCun555/Christmas-Snow-Town">Christmas Snow Town</a></h3>
+      一个可在手机、平板和桌面浏览器运行的 HTML5 游戏项目。
       <br/><br/>
-      <sub>HTML5　·　Responsive　·　Game Prototype</sub>
+      <ul>
+        <li>自适应多设备屏幕</li>
+        <li>回合制生存与逐步提升的挑战</li>
+        <li>战斗成长、装备三选一与金币商店</li>
+      </ul>
+      <sub>HTML5　/　Responsive UI　/　Game Prototype</sub>
     </td>
   </tr>
 </table>
 
+## 02 / HOW I BUILD
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>01 — EXPLORE</strong><br/>
+      拆解需求，研究可行方案。
+    </td>
+    <td width="33%" valign="top">
+      <strong>02 — BUILD</strong><br/>
+      快速实现可运行的版本。
+    </td>
+    <td width="33%" valign="top">
+      <strong>03 — REFINE</strong><br/>
+      测试细节，持续改进体验。
+    </td>
+  </tr>
+</table>
+
+---
+
 <div align="center">
-  <br/>
-  <sub>BUILD · LEARN · REFINE</sub>
+  <sub>LESS TALK. MORE BUILD.</sub>
 </div>
