@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/profile-banner.svg?v=3" alt="LinCheng — Personal Portfolio" width="100%" />
+  <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/lincheng-tree-banner-20261217.svg" alt="LinCheng — Personal Portfolio" width="100%" />
   <p>
     <a href="https://github.com/BangCun555?tab=repositories">作品项目</a>
     &nbsp;·&nbsp;
