@@ -1,81 +1,54 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/engineer-portfolio-20261217.svg" alt="LINCHENG — Independent Developer" width="100%" />
+# LINCHENG
 
-  <p>
-    <a href="https://github.com/BangCun555?tab=repositories">PROJECTS</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/BangCun555/Christmas-Snow-Town">FEATURED GAME</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/BangCun555">GITHUB PROFILE</a>
-  </p>
+**Independent Developer · Digital Builder**
 
-  <sub>INDEPENDENT DEVELOPER · DIGITAL BUILDER · ALWAYS EXPERIMENTING</sub>
+把想法做成真正能运行的产品。
+
+[Projects](https://github.com/BangCun555?tab=repositories)　·　[Featured Game](https://github.com/BangCun555/Christmas-Snow-Town)　·　[GitHub](https://github.com/BangCun555)
+
+<sub>SOFTWARE / WEB / GAME PROTOTYPES / AUTOMATION</sub>
 
 </div>
 
-<br/>
+---
 
 ## About
 
-**你好，我是 LinCheng。**
+你好，我是 LinCheng。
 
-我喜欢把一个想法从概念变成真正能运行的东西。关注的不只是代码能不能工作，也包括交互是否自然、界面是否舒服，以及产品在不同设备上的实际体验。
+我喜欢从一个具体的问题或灵感出发，把它逐步变成可以使用的东西。平时会尝试开发网页、小型软件和游戏原型，也会把 AI 工具融入研究、编程和自动化流程。
 
-我习惯先做出可运行的版本，再通过测试和迭代把细节打磨好。
+比起堆砌技术名词，我更在意最终成果：功能是否可靠、交互是否顺手、不同设备上是否好用。
 
-## Focus
+## What I Work On
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>01 / SOFTWARE</strong><br/>
-      小型应用、实用工具与产品原型
-    </td>
-    <td width="50%" valign="top">
-      <strong>02 / WEB</strong><br/>
-      网页体验、响应式界面与交互设计
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>03 / GAME</strong><br/>
-      HTML5 游戏与玩法原型
-    </td>
-    <td width="50%" valign="top">
-      <strong>04 / AUTOMATION</strong><br/>
-      AI 辅助开发与工作流自动化
-    </td>
-  </tr>
-</table>
+| Area | Focus |
+|:--|:--|
+| **Software** | 实用工具、桌面应用、产品原型 |
+| **Web** | HTML5、响应式布局、交互体验 |
+| **Game Dev** | 游戏机制、玩法原型、跨设备适配 |
+| **Automation** | AI 辅助开发、重复任务自动化 |
 
 ## Selected Work
 
 ### 🎄 Christmas Snow Town
-**A cross-device HTML5 game**
+**Cross-device HTML5 game**
 
-一个面向手机、平板与桌面浏览器的游戏项目，重点探索跨设备适配、操作体验与逐步成长的玩法设计。
+一个支持手机、平板和桌面浏览器的游戏项目，围绕生存挑战、回合推进与角色成长展开。
 
-- Responsive layout for different screen sizes
-- Round-based survival gameplay
-- Upgrade choices and in-game shop mechanics
+- 自适应不同尺寸的屏幕
+- 回合制生存与逐步增强的挑战
+- 装备选择、成长系统与金币商店
 
-[View source code →](https://github.com/BangCun555/Christmas-Snow-Town)
+[Explore the project →](https://github.com/BangCun555/Christmas-Snow-Town)
 
----
+## How I Build
 
-## Development Notes
+**Explore → Build → Test → Refine**
 
-<div align="center">
-
-| EXPLORE | BUILD | REFINE |
-|:---:|:---:|:---:|
-| Understand the problem | Make it work | Make it better |
-| 研究需求与方案 | 实现可运行版本 | 测试、修复、打磨 |
-
-</div>
-
-我更在意真实可用的成果：能运行、能体验、能持续改进。
+先理解问题，再做出可运行的版本；通过实际测试发现问题，最后持续打磨细节。
 
 ## GitHub Activity
 
@@ -85,10 +58,6 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BangCun555&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
 </div>
 
-<br/>
-
 <div align="center">
   <sub>Curiosity keeps me moving. Building keeps me learning.</sub>
-  <br/>
-  <sub>LESS TALK. MORE BUILD.</sub>
 </div>
