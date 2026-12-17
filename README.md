@@ -26,13 +26,3 @@
 **[Christmas Snow Town ↗](https://github.com/BangCun555/Christmas-Snow-Town)**
 
 一款使用 HTML5 制作的小游戏，支持手机、平板和电脑。
-
-### 常用工具
-
-HTML · CSS · JavaScript · GitHub · ChatGPT · Claude
-
----
-
-<p align="center">
-  <sub>MADE WITH CURIOSITY.</sub>
-</p>
