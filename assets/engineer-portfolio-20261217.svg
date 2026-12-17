@@ -1,28 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">LINCHENG — Independent Developer</title>
+<desc id="desc">A minimal dark developer portfolio banner with soft blue light, fine grid, and geometric line art.</desc>
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081321"/><stop offset=".55" stop-color="#10243b"/><stop offset="1" stop-color="#091522"/></linearGradient>
-<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5bc0be"/><stop offset="1" stop-color="#7aa7ff"/></linearGradient>
-<pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9bb6d1" stroke-opacity=".09" stroke-width="1"/></pattern>
-<radialGradient id="glow"><stop offset="0" stop-color="#3d85a8" stop-opacity=".25"/><stop offset="1" stop-color="#3d85a8" stop-opacity="0"/></radialGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080b12"/><stop offset=".52" stop-color="#101827"/><stop offset="1" stop-color="#090e18"/></linearGradient>
+  <linearGradient id="line" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9bd8dc"/><stop offset=".55" stop-color="#789cf4"/><stop offset="1" stop-color="#b4a2f5"/></linearGradient>
+  <radialGradient id="light"><stop offset="0" stop-color="#597bb9" stop-opacity=".25"/><stop offset="1" stop-color="#597bb9" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c8d6ee" stroke-opacity=".055"/></pattern>
+  <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
 </defs>
-<rect width="1200" height="390" rx="22" fill="url(#bg)"/>
-<rect width="1200" height="390" rx="22" fill="url(#grid)"/>
-<ellipse cx="950" cy="170" rx="330" ry="270" fill="url(#glow)"/>
-<g fill="none" stroke="url(#accent)" stroke-width="1.5" opacity=".58">
-<path d="M760 75H1090V305H820V250H760Z"/>
-<path d="M800 110H1050V270H850V225H800Z" opacity=".55"/>
-<path d="M880 75V305M970 75V305M760 150H1090M760 230H1090" opacity=".28"/>
-<path d="M850 225l55-55 42 35 72-82" stroke-width="2.5"/>
-<circle cx="905" cy="170" r="4" fill="#5bc0be"/><circle cx="947" cy="205" r="4" fill="#7aa7ff"/><circle cx="1019" cy="123" r="4" fill="#5bc0be"/>
+<rect width="1200" height="380" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="380" rx="24" fill="url(#grid)"/>
+<ellipse cx="940" cy="180" rx="310" ry="240" fill="url(#light)" filter="url(#blur)"/>
+<g fill="none" stroke="url(#line)" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="805" y="66" width="260" height="246" rx="18" opacity=".38"/>
+  <rect x="836" y="96" width="198" height="186" rx="12" opacity=".23"/>
+  <path d="M866 156l-30 30 30 30M1000 156l30 30-30 30M964 143l-34 86" stroke-width="2.2" opacity=".8"/>
+  <path d="M905 66V42h60v24M905 312v24h60v-24" opacity=".32"/>
+  <circle cx="935" cy="186" r="104" stroke-dasharray="2 10" opacity=".22"/>
+  <circle cx="935" cy="186" r="4" fill="#a5d8df" stroke="none"/>
 </g>
-<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" fill="#edf4fb">
-<text x="92" y="100" font-size="15" letter-spacing="5" fill="#8fa9c3">INDEPENDENT DEVELOPER / DIGITAL BUILDER</text>
-<text x="88" y="194" font-size="78" font-weight="650" letter-spacing="-3">LINCHENG</text>
-<text x="94" y="238" font-size="20" fill="#b5c8dc">Web · Game Prototypes · AI-assisted Development</text>
-<text x="94" y="310" font-size="13" letter-spacing="3" fill="#78c9c5">DESIGN  /  BUILD  /  ITERATE</text>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <text x="92" y="91" fill="#a4b3ca" font-size="13" letter-spacing="5">INDEPENDENT DEVELOPER</text>
+  <text x="86" y="190" fill="#f3f6fc" font-size="82" font-weight="650" letter-spacing="-4">LINCHENG</text>
+  <rect x="92" y="220" width="56" height="2" rx="1" fill="url(#line)"/>
+  <text x="92" y="260" fill="#c1cde0" font-size="20">Turning ideas into working products.</text>
+  <text x="92" y="310" fill="#8294ad" font-size="12" letter-spacing="3">WEB  /  SOFTWARE  /  GAME PROTOTYPES  /  AUTOMATION</text>
 </g>
-<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8fa9c3" opacity=".8">
-<text x="830" y="340">SYSTEM / ONLINE</text><text x="1060" y="340" text-anchor="end">v.2026</text>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8090a8" opacity=".7">
+  <text x="1090" y="342" text-anchor="end">BUILD • TEST • REFINE</text>
+  <text x="92" y="350">LC / 001</text>
 </g>
-<path d="M94 274H300" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"/>
 </svg>
