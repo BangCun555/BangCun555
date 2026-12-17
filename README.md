@@ -1,8 +1,5 @@
 <div align="center">
-
-  <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/profile-cover.svg" alt="BangCun555 — Code, Create, Share" width="100%" />
-
-  <p>
+<p>
     <a href="https://github.com/BangCun555?tab=repositories">PROJECTS</a>
     &nbsp;·&nbsp;
     <a href="https://github.com/BangCun555/Christmas-Snow-Town">FEATURED GAME</a>
