@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Christmas Snow Town</title>
+<desc id="desc">A stylized winter town at night, with snowy rooftops and a softly glowing Christmas tree.</desc>
+<defs>
+ <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#101a42"/><stop offset="1" stop-color="#263c70"/></linearGradient>
+ <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f1f5ff"/><stop offset="1" stop-color="#b8c9e8"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#ffd879" stop-opacity=".8"/><stop offset="1" stop-color="#ffd879" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="960" height="520" rx="24" fill="url(#sky)"/>
+<circle cx="480" cy="245" r="220" fill="url(#light)"/>
+<g fill="#edf3ff" opacity=".8"><circle cx="96" cy="76" r="3"/><circle cx="188" cy="142" r="2"/><circle cx="324" cy="72" r="2.5"/><circle cx="704" cy="94" r="2"/><circle cx="840" cy="168" r="3"/><circle cx="770" cy="52" r="1.8"/></g>
+<g fill="#dce7fa" opacity=".75">
+ <path d="M0 358L0 310 72 242l76 68v48z"/><path d="M70 358V284l83-69 82 69v74z"/>
+ <path d="M704 360v-82l76-67 78 67v82z"/><path d="M820 360v-65l70-62 70 62v65z"/>
+</g>
+<g fill="#26385f">
+ <path d="M20 360V312l52-50 52 50v48z"/><path d="M115 360v-63l58-48 58 48v63z"/>
+ <path d="M731 360v-63l49-44 51 44v63z"/><path d="M835 360v-54l55-48 55 48v54z"/>
+</g>
+<g fill="#f6d27d">
+ <rect x="52" y="315" width="17" height="24" rx="3"/><rect x="91" y="315" width="17" height="24" rx="3"/>
+ <rect x="153" y="315" width="18" height="23" rx="3"/><rect x="198" y="315" width="18" height="23" rx="3"/>
+ <rect x="759" y="316" width="18" height="23" rx="3"/><rect x="806" y="316" width="18" height="23" rx="3"/>
+ <rect x="860" y="315" width="18" height="23" rx="3"/><rect x="911" y="315" width="18" height="23" rx="3"/>
+</g>
+<path d="M0 386Q190 360 390 391T960 380V520H0Z" fill="url(#snow)"/>
+<g transform="translate(480 140)">
+ <path d="M0 0L-104 142H104Z" fill="#287c61"/><path d="M0 64L-124 214H124Z" fill="#236a55"/><path d="M0 132L-146 286H146Z" fill="#1d5849"/>
+ <path d="M0 0L-25 34H26Z" fill="#f6d27d"/>
+ <g fill="#f6d27d"><circle cx="-40" cy="92" r="8"/><circle cx="42" cy="119" r="9"/><circle cx="-69" cy="178" r="8"/><circle cx="70" cy="204" r="9"/><circle cx="-16" cy="245" r="8"/><circle cx="28" cy="157" r="7"/></g>
+ <path d="M-21 286H21V330H-21Z" fill="#76543d"/>
+</g>
+<g fill="#fff" opacity=".75"><circle cx="266" cy="417" r="4"/><circle cx="322" cy="460" r="3"/><circle cx="650" cy="424" r="4"/><circle cx="715" cy="472" r="3"/><circle cx="144" cy="470" r="3"/></g>
+<g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+ <text x="480" y="462" fill="#26385f" font-size="18" letter-spacing="7">CHRISTMAS</text>
+ <text x="480" y="495" fill="#172649" font-size="28" font-weight="700" letter-spacing="5">SNOW TOWN</text>
+</g>
+</svg>
