@@ -34,7 +34,8 @@
       <p><strong>HTML5 · Canvas · Cross-device</strong></p>
       <p>눈 내리는 크리스마스 마을을 테마로 한 캐주얼 미니게임 모음입니다. 모바일, 태블릿 및 데스크톱 브라우저를 지원합니다.</p>
       <p><sub>5가지 게임 모드　·　25개 레벨　·　터치 및 키보드 조작</sub></p>
-      <a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="소스 코드 보기" /></a>
+<a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="View source code" /></a>
+      <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/RELEASE-v1.0.0-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Download release v1.0.0" /></a>
     </td>
   </tr>
 </table>
