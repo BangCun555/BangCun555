@@ -31,7 +31,6 @@
   <text x="102" y="222" fill="#f1f5f1" font-size="82" font-weight="650" letter-spacing="-3">LinCheng</text>
   <rect x="108" y="258" width="58" height="3" rx="1.5" fill="url(#accent)"/>
   <text x="108" y="306" fill="#c2ccc5" font-size="21" letter-spacing=".4">Software · Web · Games</text>
-  <text x="108" y="350" fill="#84958b" font-size="16" letter-spacing=".5">把想法，做成真正能运行的作品。</text>
 </g>
 <g transform="translate(820 84)" filter="url(#shadow)">
   <rect width="510" height="292" rx="18" fill="url(#panel)" stroke="#dce9df" stroke-opacity=".14"/>
