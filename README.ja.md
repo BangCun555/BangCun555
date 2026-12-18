@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/BangCun555?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Browse-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Browse projects" /></a>
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/FEATURED-Christmas_Snow_Town-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Featured project" /></a>
+  <a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases"><img src="https://img.shields.io/badge/FEATURED-DynamicGIF_Converter-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Featured project" /></a>
   <a href="https://github.com/BangCun555"><img src="https://img.shields.io/badge/GITHUB-Profile-202923?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
 </p>
 
@@ -13,46 +13,55 @@
 <p align="center"><strong>アイデアを、実際に動く作品へ。</strong></p>
 
 <p align="center">
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town"><ins>注目プロジェクトを見る →</ins></a>
+  <a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases"><ins>注目プロジェクトを見る →</ins></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/BangCun555?tab=repositories"><ins>プロジェクト一覧</ins></a>
+  <a href="https://github.com/BangCun555?tab=repositories"><ins>すべてのリポジトリを見る</ins></a>
 </p>
 
 ---
 
-## 注目プロジェクト
+## 注目プロジェクト · DynamicGIF Converter
 
 <table>
   <tr>
     <td width="44%" valign="middle">
-      <a href="https://github.com/BangCun555/Christmas-Snow-Town">
+      <a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/tag/v0.1.1">
+        <img src="https://img.shields.io/badge/WINDOWS-0.1.1_Stable-202923?style=for-the-badge&logo=github&logoColor=9BDAB7" width="100%" alt="DynamicGIF Windows 0.1.1 stable release" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h3>DynamicGIF Converter · 動画・GIF変換ツール</h3>
+      <p><strong>Android · Windows · WebView</strong></p>
+      <p>端末内の動画やGIFを選択し、出力サイズの調整、プレビュー四隅をドラッグするトリミング、GIFへの書き出しができます。Android版とWindows版は別々のリリースです。</p>
+      <p><sub>Android：1.0.0　·　Windows：0.1.1（実機で正常動作を確認したバージョンに復元）</sub></p>
+      <p><strong>Android：</strong><a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/download/v1.0.0/mobile-android-debug.apk">Android 1.0.0 APKをダウンロード</a></p>
+      <p><strong>Windows：</strong><a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/download/v0.1.1/DynamicGIF-Windows-0.1.1.2.zip">Windows 0.1.1 ポータブル版 ZIPをダウンロード</a>（解凍後、DynamicGIFConverter.exeを実行。Microsoft Edge WebView2 Runtimeが必要です）。</p>
+      <p><a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/tag/v0.1.1">Windows 0.1.1 リリースページ</a>　·　<a href="https://github.com/BangCun555/DynamicGIF-Converter-Release">公開リリースリポジトリ</a></p>
+    </td>
+  </tr>
+</table>
+
+## Christmas Snow Town · クリスマス・スノータウン
+
+<table>
+  <tr>
+    <td width="44%" valign="middle">
+      <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release">
         <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/christmas-snow-town.svg" width="100%" alt="Christmas Snow Town — winter game artwork" />
       </a>
     </td>
     <td valign="middle">
       <h3>Christmas Snow Town</h3>
-      <p><strong>HTML5 · Canvas · Cross-device</strong></p>
-      <p>雪のクリスマスタウンをテーマにしたカジュアルゲーム集。スマートフォン、タブレット、デスクトップブラウザに対応しています。</p>
-      <p><sub>5つのゲームモード　·　25ステージ　·　タッチ＆キーボード操作</sub></p>
-<a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="View source code" /></a>
-      <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/RELEASE-v1.0.0-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Download release v1.0.0" /></a>
+      <p><strong>HTML5 · Canvas · Android</strong></p>
+      <p>雪のクリスマスの夜と冬の街をテーマにした、軽量なカジュアルゲームです。複数のミニゲームを通じて、スマートフォンで気軽に楽しめます。</p>
+      <p><sub>5つのゲームモード　·　25ステージ　·　タッチ操作</sub></p>
+      <p><strong>Android：</strong><a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk">v1.2.0 APKをダウンロード</a></p>
+      <p><a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases">すべてのリリース</a></p>
     </td>
   </tr>
 </table>
 
-## Android版ダウンロード
-
-<div align="center">
-  <p><strong>Christmas Snow Town · Android Edition</strong></p>
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk"><img src="https://img.shields.io/badge/DOWNLOAD-APK-202923?style=for-the-badge&logo=android&logoColor=9BDAB7" alt="Android APKをダウンロード" /></a>
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/OPEN_IN_BROWSER-↗-30363D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ブラウザでリリースページを開く" /></a>
-  <br />
-  <sub>直接ダウンロードできない場合は、リリースページを開いて外部ブラウザをお試しください。</sub>
-  <br />
-  <sub>公式リリース · v1.0.0 · Android APK</sub>
-</div>
-
-## 技術とツール
+## 技術・ツール
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
