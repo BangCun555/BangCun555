@@ -29,9 +29,9 @@
     </td>
     <td valign="middle">
       <h3>Christmas Snow Town</h3>
-      <p><strong>HTML5 · Canvas · Electron · Android</strong></p>
-      <p>一款以圣诞雪夜与冬日小镇为主题的轻量休闲游戏。通过多个小游戏关卡，把节日氛围和简单、有趣的互动带到手机与电脑。</p>
-      <p><sub>5 种玩法　·　25 个关卡　·　触控与键盘操作</sub></p>
+      <p><strong>HTML5 · Canvas · Android</strong></p>
+      <p>一款以圣诞雪夜与冬日小镇为主题的轻量休闲游戏。通过多个小游戏关卡，把节日氛围和简单、有趣的互动带到手机。</p>
+      <p><sub>5 种玩法　·　25 个关卡　·　触控操作</sub></p>
       <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release"><img src="https://img.shields.io/badge/DOWNLOAD-Official_Releases-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Official releases" /></a>
       <a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/DEVELOPMENT-Private_Source-30363D?style=flat-square&logo=github&logoColor=white" alt="Private source repository" /></a>
     </td>
@@ -40,16 +40,15 @@
 
 ## Christmas Snow Town · 游戏介绍与下载
 
-**Christmas Snow Town（圣诞雪镇）** 是一款以冬日圣诞小镇为主题的休闲小游戏合集。游戏采用 HTML5 Canvas 制作，提供多个轻量关卡，支持触控操作；桌面版本通过 Electron 封装。
+**Christmas Snow Town（圣诞雪镇）** 是一款以冬日圣诞小镇为主题的休闲小游戏合集。游戏采用 HTML5 Canvas 制作，提供多个轻量关卡，支持触控操作。
 
 - **Android：** [下载 v1.2.0 APK](https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk)
-- **Windows x64：** 便携版已完成构建，正式发行文件正在整理中。
 - **统一发行页面：** [Christmas Snow Town Releases](https://github.com/BangCun555/Christmas-Snow-Town-Release/releases)
 
 <div align="center">
   <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases"><img src="https://img.shields.io/badge/OPEN-Official_Releases-202923?style=for-the-badge&logo=github&logoColor=9BDAB7" alt="Open official releases" /></a>
   <br />
-  <sub>Android APK available · Windows x64 build prepared</sub>
+  <sub>Android APK available</sub>
 </div>
 
 ## Stack & Tools
