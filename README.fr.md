@@ -61,4 +61,3 @@
   <img src="https://img.shields.io/badge/Canvas_API-202923?style=flat-square&logo=html5&logoColor=9BDAB7" alt="Canvas API" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
-<p><sub>AI-assisted workflow　·　ChatGPT　·　Claude</sub></p>
