@@ -35,7 +35,7 @@
       <p>A casual mini-game collection set in a snowy Christmas town, designed for phones, tablets, and desktop browsers.</p>
       <p><sub>5 game modes　·　25 levels　·　Touch and keyboard controls</sub></p>
 <a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="View source code" /></a>
-      <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/RELEASE-v1.0.0-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Download release v1.0.0" /></a>
+      <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/RELEASE-v1.0.0-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Download release v1.0.0" /></a>
     </td>
   </tr>
 </table>
@@ -44,8 +44,8 @@
 
 <div align="center">
   <p><strong>Christmas Snow Town · Android Edition</strong></p>
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk"><img src="https://img.shields.io/badge/DOWNLOAD-APK-202923?style=for-the-badge&logo=android&logoColor=9BDAB7" alt="Download Android APK" /></a>
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/OPEN_IN_BROWSER-↗-30363D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open release page in browser" /></a>
+  <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk"><img src="https://img.shields.io/badge/DOWNLOAD-APK-202923?style=for-the-badge&logo=android&logoColor=9BDAB7" alt="Download Android APK" /></a>
+  <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/OPEN_IN_BROWSER-↗-30363D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Open release page in browser" /></a>
   <br />
   <sub>If the download does not start, open the release page and try an external browser.</sub>
   <br />
