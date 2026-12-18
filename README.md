@@ -51,6 +51,32 @@
   <sub>Android APK available</sub>
 </div>
 
+
+## DynamicGIF Converter · 动态 GIF 转换工具
+
+<table>
+  <tr>
+    <td width="44%" valign="middle">
+      <a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases">
+        <img src="https://img.shields.io/badge/ANDROID-APK_Release-202923?style=for-the-badge&logo=android&logoColor=9BDAB7" width="100%" alt="DynamicGIF Converter Android release" />
+      </a>
+    </td>
+    <td valign="middle">
+      <h3>DynamicGIF Converter</h3>
+      <p><strong>Android · Windows · WebView</strong></p>
+      <p>一款轻量级动态 GIF 转换工具。支持在安卓设备上选择本地视频或 GIF 素材，并通过系统文件保存流程导出转换结果。</p>
+      <p><sub>Android 6.0+（API 23）　·　首发版本 v0.1.0</sub></p>
+      <a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases"><img src="https://img.shields.io/badge/DOWNLOAD-Official_Releases-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Official releases" /></a>
+      <a href="https://github.com/BangCun555/DynamicGIF-Converter-Release"><img src="https://img.shields.io/badge/RELEASE-Repository-30363D?style=flat-square&logo=github&logoColor=white" alt="Public release repository" /></a>
+    </td>
+  </tr>
+</table>
+
+**Android 下载：** [打开 DynamicGIF Converter 官方发行页](https://github.com/BangCun555/DynamicGIF-Converter-Release/releases)
+
+> 下载页面目前已建立，APK 文件仍需同步上传；目标是提供独立 APK，下载后直接安装，无需解压。媒体格式兼容性取决于设备系统解码能力。
+
+
 ## Stack & Tools
 
 <p>
