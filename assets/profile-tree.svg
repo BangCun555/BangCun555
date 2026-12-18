@@ -1,54 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="480" viewBox="0 0 1440 480" role="img" aria-labelledby="title desc">
+<title id="title">LinCheng — Independent Digital Builder</title>
+<desc id="desc">A quiet, cinematic forest landscape with a solitary old tree and warm evening light.</desc>
 <defs>
-  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101c2b"/><stop offset=".52" stop-color="#263d4a"/><stop offset="1" stop-color="#758b83"/></linearGradient>
-  <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#344f4a"/><stop offset="1" stop-color="#172b2c"/></linearGradient>
-  <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#26302d"/><stop offset=".5" stop-color="#665b4b"/><stop offset="1" stop-color="#28332f"/></linearGradient>
-  <radialGradient id="moon"><stop stop-color="#fff4d8" stop-opacity=".9"/><stop offset="1" stop-color="#fff4d8" stop-opacity="0"/></radialGradient>
-  <filter id="blur"><feGaussianBlur stdDeviation="22"/></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#101b20"/>
+    <stop offset=".55" stop-color="#243b39"/>
+    <stop offset="1" stop-color="#69796a"/>
+  </linearGradient>
+  <linearGradient id="horizon" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#b5a987" stop-opacity=".12"/>
+    <stop offset="1" stop-color="#d5c7a0" stop-opacity=".02"/>
+  </linearGradient>
+  <linearGradient id="trunk" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#1a2724"/><stop offset=".48" stop-color="#645c48"/><stop offset="1" stop-color="#202c27"/>
+  </linearGradient>
+  <radialGradient id="sun">
+    <stop stop-color="#f0dfb9" stop-opacity=".78"/>
+    <stop offset=".35" stop-color="#d9c69e" stop-opacity=".22"/>
+    <stop offset="1" stop-color="#d9c69e" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ridge" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#52685a"/><stop offset="1" stop-color="#172923"/>
+  </linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="28"/></filter>
+  <filter id="grain">
+    <feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 .07"/></feComponentTransfer>
+  </filter>
 </defs>
-<rect width="1200" height="420" fill="url(#sky)"/>
-<circle cx="930" cy="104" r="115" fill="url(#moon)"/>
-<circle cx="930" cy="104" r="35" fill="#f4e9ce" opacity=".82"/>
-<g fill="#dce6d9" opacity=".6"><circle cx="145" cy="82" r="1.5"/><circle cx="240" cy="130" r="1"/><circle cx="510" cy="62" r="1.4"/><circle cx="1080" cy="200" r="1.3"/><circle cx="790" cy="48" r="1"/></g>
-<path d="M0 290 Q170 220 330 282 T650 268 T960 260 T1200 280 V420 H0Z" fill="#526b63" opacity=".45"/>
-<path d="M0 330 Q180 280 360 322 T720 310 T1000 300 T1200 320 V420 H0Z" fill="url(#ground)"/>
-<ellipse cx="480" cy="350" rx="310" ry="40" fill="#a8b5a0" opacity=".12" filter="url(#blur)"/>
-<!-- tree trunk and roots -->
-<path d="M480 390 C475 330 468 270 478 212 C482 173 468 133 451 94 C478 119 501 157 504 193 C514 151 539 111 574 82 C548 127 530 168 530 211 C531 270 520 330 535 390Z" fill="url(#trunk)"/>
-<path d="M489 390 Q455 374 424 389 Q462 379 493 403 Q518 377 561 390 Q528 369 510 382Z" fill="#403f35"/>
-<!-- branches -->
-<g fill="none" stroke="#4b4b3d" stroke-linecap="round">
- <path d="M492 247 Q425 200 376 154 Q338 120 304 112" stroke-width="13"/>
- <path d="M497 215 Q555 170 603 130 Q636 103 671 96" stroke-width="12"/>
- <path d="M481 185 Q445 140 431 101 Q419 72 420 48" stroke-width="9"/>
- <path d="M516 178 Q542 132 552 88 Q558 59 552 35" stroke-width="9"/>
- <path d="M471 282 Q405 257 350 259 Q319 261 291 277" stroke-width="8"/>
- <path d="M525 274 Q592 237 650 240 Q688 242 718 262" stroke-width="8"/>
+<rect width="1440" height="480" fill="url(#bg)"/>
+<circle cx="1010" cy="165" r="210" fill="url(#sun)"/>
+<circle cx="1010" cy="165" r="54" fill="#e6d7b7" opacity=".42"/>
+<path d="M0 310 Q210 250 420 302 T850 286 T1440 300 V480 H0Z" fill="#66786a" opacity=".22"/>
+<path d="M0 360 Q230 300 470 344 T930 328 T1440 350 V480 H0Z" fill="url(#ridge)"/>
+<path d="M0 408 Q250 365 520 398 T1040 390 T1440 402 V480 H0Z" fill="#152923" opacity=".9"/>
+<ellipse cx="425" cy="402" rx="310" ry="38" fill="#c3b38b" opacity=".12" filter="url(#soft)"/>
+<!-- distant pines -->
+<g fill="#182c28" opacity=".72">
+ <path d="M60 365l38-115 38 115zM110 365l47-145 47 145zM190 370l35-105 35 105z"/>
+ <path d="M700 355l38-120 38 120zM755 355l48-150 48 150zM830 360l35-112 35 112z"/>
+ <path d="M1190 365l40-126 40 126zM1250 365l48-148 48 148zM1340 370l34-108 34 108z"/>
 </g>
-<!-- canopy clusters -->
-<g fill="#29483f">
- <ellipse cx="340" cy="105" rx="102" ry="62"/><ellipse cx="426" cy="76" rx="100" ry="63"/>
- <ellipse cx="535" cy="68" rx="105" ry="65"/><ellipse cx="640" cy="105" rx="100" ry="60"/>
- <ellipse cx="700" cy="156" rx="83" ry="57"/><ellipse cx="310" cy="173" rx="83" ry="55"/>
- <ellipse cx="425" cy="151" rx="106" ry="66"/><ellipse cx="555" cy="151" rx="110" ry="67"/>
- <ellipse cx="620" cy="202" rx="78" ry="47"/><ellipse cx="380" cy="220" rx="77" ry="43"/>
+<!-- tree -->
+<g>
+ <path d="M420 435 C410 360 410 300 426 238 C438 188 410 142 380 102 C425 125 454 169 460 211 C478 159 515 116 566 82 C530 137 505 183 504 237 C504 302 500 370 520 435Z" fill="url(#trunk)"/>
+ <path d="M441 435 Q393 411 348 433 Q402 414 452 452 Q493 418 552 438 Q509 409 482 423Z" fill="#1b2924"/>
+ <g fill="none" stroke="#303d32" stroke-linecap="round">
+  <path d="M443 280Q355 228 294 162Q260 127 220 119" stroke-width="17"/>
+  <path d="M456 242Q548 184 611 126Q646 95 687 87" stroke-width="15"/>
+  <path d="M431 211Q388 150 385 93" stroke-width="11"/>
+  <path d="M486 204Q528 142 532 78" stroke-width="11"/>
+  <path d="M430 321Q341 292 267 304" stroke-width="10"/>
+  <path d="M498 314Q590 274 673 293" stroke-width="10"/>
+ </g>
+ <g fill="#213c32">
+  <ellipse cx="263" cy="133" rx="112" ry="66"/><ellipse cx="365" cy="87" rx="116" ry="72"/>
+  <ellipse cx="494" cy="83" rx="124" ry="76"/><ellipse cx="620" cy="127" rx="112" ry="68"/>
+  <ellipse cx="680" cy="197" rx="91" ry="60"/><ellipse cx="281" cy="218" rx="92" ry="59"/>
+  <ellipse cx="407" cy="177" rx="122" ry="77"/><ellipse cx="544" cy="178" rx="126" ry="78"/>
+  <ellipse cx="625" cy="246" rx="82" ry="49"/><ellipse cx="358" cy="274" rx="82" ry="48"/>
+ </g>
+ <g fill="#42604b" opacity=".88">
+  <circle cx="250" cy="115" r="39"/><circle cx="333" cy="76" r="45"/><circle cx="420" cy="65" r="47"/>
+  <circle cx="511" cy="67" r="48"/><circle cx="600" cy="100" r="43"/><circle cx="674" cy="174" r="39"/>
+  <circle cx="312" cy="202" r="43"/><circle cx="397" cy="159" r="50"/><circle cx="493" cy="143" r="53"/>
+  <circle cx="583" cy="174" r="46"/><circle cx="640" cy="235" r="34"/>
+ </g>
+ <g fill="#9aaa7e" opacity=".38">
+  <circle cx="300" cy="94" r="18"/><circle cx="382" cy="57" r="16"/><circle cx="470" cy="93" r="18"/>
+  <circle cx="558" cy="76" r="17"/><circle cx="630" cy="133" r="17"/><circle cx="367" cy="193" r="16"/>
+  <circle cx="477" cy="160" r="18"/><circle cx="566" cy="194" r="16"/>
+ </g>
 </g>
-<g fill="#426456" opacity=".9">
- <circle cx="300" cy="89" r="39"/><circle cx="366" cy="61" r="42"/><circle cx="438" cy="47" r="46"/>
- <circle cx="512" cy="55" r="43"/><circle cx="584" cy="73" r="45"/><circle cx="657" cy="111" r="43"/>
- <circle cx="704" cy="160" r="35"/><circle cx="337" cy="157" r="42"/><circle cx="408" cy="139" r="47"/>
- <circle cx="492" cy="131" r="48"/><circle cx="574" cy="151" r="45"/><circle cx="638" cy="198" r="34"/>
-</g>
-<g fill="#78907a" opacity=".52">
- <circle cx="330" cy="72" r="18"/><circle cx="405" cy="54" r="16"/><circle cx="474" cy="80" r="19"/>
- <circle cx="553" cy="53" r="17"/><circle cx="622" cy="97" r="18"/><circle cx="371" cy="169" r="17"/>
- <circle cx="466" cy="146" r="20"/><circle cx="548" cy="170" r="17"/><circle cx="680" cy="175" r="14"/>
-</g>
-<!-- small firefly lights -->
-<g fill="#f2dca8"><circle cx="760" cy="280" r="2.2"/><circle cx="805" cy="244" r="1.5"/><circle cx="250" cy="300" r="1.8"/><circle cx="685" cy="320" r="1.5"/></g>
-<path d="M0 398 Q250 380 470 397 T900 390 T1200 397" fill="none" stroke="#8a9a83" stroke-opacity=".32"/>
-<g font-family="ui-sans-serif,system-ui,sans-serif" fill="#e8e9dc">
- <text x="820" y="310" font-size="12" letter-spacing="5" opacity=".78">LINCHENG</text>
- <text x="820" y="337" font-size="10" letter-spacing="3" opacity=".52">INDEPENDENTLY BUILDING</text>
+<g fill="#e8d6aa" opacity=".7"><circle cx="750" cy="330" r="2"/><circle cx="810" cy="285" r="1.5"/><circle cx="180" cy="330" r="1.7"/><circle cx="690" cy="390" r="1.5"/></g>
+<rect width="1440" height="480" filter="url(#grain)" opacity=".35"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#f0eee4">
+ <text x="850" y="245" font-size="15" letter-spacing="7" opacity=".72">INDEPENDENT DIGITAL BUILDER</text>
+ <text x="844" y="312" font-size="62" font-weight="500" letter-spacing="2">LinCheng</text>
+ <path d="M850 340H1110" stroke="#d9d2bd" stroke-opacity=".45"/>
+ <text x="850" y="375" font-size="13" letter-spacing="4" opacity=".68">SOFTWARE  ·  WEB  ·  GAMES</text>
 </g>
 </svg>
