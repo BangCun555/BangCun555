@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/BangCun555?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Explore-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Explore projects" /></a>
   <a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/FEATURED-Christmas_Snow_Town-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Featured project" /></a>
-  <a href="https://github.com/BangCun555"><img src="https://img.shields.io/badge/PROFILE-GitHub-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="GitHub profile" /></a>
+  <a href="https://github.com/BangCun555"><img src="https://img.shields.io/badge/PROFILE-GitHub-202923?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
 </p>
 
 <p align="center">
@@ -48,15 +48,6 @@
     </td>
   </tr>
 </table>
-
-## 🎯 Areas of Interest
-
-| Area | What I Explore |
-|:--|:--|
-| **Web & UI** | 响应式页面、交互设计、跨设备体验 |
-| **Game Development** | Canvas 绘制、玩法机制、关卡与成长系统 |
-| **Software** | 轻量工具、实用功能、产品原型 |
-| **AI & Automation** | AI 辅助编程、工作流与重复任务自动化 |
 
 ## ⚙️ How I Build
 
