@@ -72,7 +72,7 @@
   </tr>
 </table>
 
-**Android：** [下载 v0.1.0 APK](https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/download/v0.1.0/mobile-android-debug.apk)
+**Android：** [下载 v0.1.1 APK](https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/download/v0.1.1/mobile-android-debug.apk)
 
 - **官方发行页面：** [DynamicGIF Converter Releases](https://github.com/BangCun555/DynamicGIF-Converter-Release/releases)
 - 下载链接直接指向 APK 文件，点击后由浏览器处理下载，无需先进入发行页或下载 ZIP。最低 Android 版本：Android 6.0（API 23）。媒体格式兼容性取决于设备系统解码能力。
