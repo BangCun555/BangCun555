@@ -35,7 +35,7 @@
       <p>Una colección de minijuegos casuales ambientada en un pueblo navideño nevado, compatible con móviles, tabletas y navegadores de escritorio.</p>
       <p><sub>5 modos de juego　·　25 niveles　·　Controles táctiles y teclado</sub></p>
 <a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="View source code" /></a>
-      <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/RELEASE-v1.0.0-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Download release v1.0.0" /></a>
+      <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/RELEASE-v1.0.0-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Download release v1.0.0" /></a>
     </td>
   </tr>
 </table>
