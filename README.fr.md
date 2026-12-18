@@ -45,6 +45,9 @@
 <div align="center">
   <p><strong>Christmas Snow Town · Android Edition</strong></p>
   <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk"><img src="https://img.shields.io/badge/DOWNLOAD-APK-202923?style=for-the-badge&logo=android&logoColor=9BDAB7" alt="Télécharger l’APK Android" /></a>
+  <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/OPEN_IN_BROWSER-↗-30363D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ouvrir la page de version dans le navigateur" /></a>
+  <br />
+  <sub>Si le téléchargement ne démarre pas, ouvre la page de version avec un navigateur externe.</sub>
   <br />
   <sub>Version officielle · v1.0.0 · APK Android</sub>
 </div>
