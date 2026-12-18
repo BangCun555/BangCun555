@@ -4,14 +4,14 @@
 
 <p align="center">
   <a href="https://github.com/BangCun555?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Browse-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Browse projects" /></a>
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/FEATURED-Christmas_Snow_Town-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Featured project" /></a>
+  <a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases"><img src="https://img.shields.io/badge/FEATURED-DynamicGIF_Converter-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Featured project" /></a>
   <a href="https://github.com/BangCun555"><img src="https://img.shields.io/badge/GITHUB-Profile-202923?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
 </p>
 
 <p align="center"><sub><strong>简体中文</strong>　·　<a href="README.en.md">English</a>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.ko.md">한국어</a>　·　<a href="README.es.md">Español</a>　·　<a href="README.fr.md">Français</a></sub></p>
 
 <p align="center">
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town"><ins>查看精选项目 →</ins></a>
+  <a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases"><ins>查看精选项目 →</ins></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/BangCun555?tab=repositories"><ins>浏览全部仓库</ins></a>
 </p>
@@ -37,20 +37,6 @@
     </td>
   </tr>
 </table>
-
-## Christmas Snow Town · 游戏介绍与下载
-
-**Christmas Snow Town（圣诞雪镇）** 是一款以冬日圣诞小镇为主题的休闲小游戏合集。游戏采用 HTML5 Canvas 制作，提供多个轻量关卡，支持触控操作。
-
-- **Android：** [下载 v1.2.0 APK](https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk)
-- **统一发行页面：** [Christmas Snow Town Releases](https://github.com/BangCun555/Christmas-Snow-Town-Release/releases)
-
-<div align="center">
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases"><img src="https://img.shields.io/badge/OPEN-Official_Releases-202923?style=for-the-badge&logo=github&logoColor=9BDAB7" alt="Open official releases" /></a>
-  <br />
-  <sub>Android APK available</sub>
-</div>
-
 
 ## DynamicGIF Converter · 动态 GIF 转换工具
 
@@ -78,6 +64,20 @@
 
 - **官方发行页面：** [DynamicGIF Converter Releases](https://github.com/BangCun555/DynamicGIF-Converter-Release/releases)
 - 下载链接直接指向 APK 文件，点击后由浏览器处理下载，无需先进入发行页或下载 ZIP。最低 Android 版本：Android 6.0（API 23）。媒体格式兼容性取决于设备系统解码能力。
+
+
+## Christmas Snow Town · 游戏介绍与下载
+
+**Christmas Snow Town（圣诞雪镇）** 是一款以冬日圣诞小镇为主题的休闲小游戏合集。游戏采用 HTML5 Canvas 制作，提供多个轻量关卡，支持触控操作。
+
+- **Android：** [下载 v1.2.0 APK](https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk)
+- **统一发行页面：** [Christmas Snow Town Releases](https://github.com/BangCun555/Christmas-Snow-Town-Release/releases)
+
+<div align="center">
+  <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases"><img src="https://img.shields.io/badge/OPEN-Official_Releases-202923?style=for-the-badge&logo=github&logoColor=9BDAB7" alt="Open official releases" /></a>
+  <br />
+  <sub>Android APK available</sub>
+</div>
 
 
 ## Stack & Tools
