@@ -10,8 +10,6 @@
 
 <p align="center"><sub><strong>简体中文</strong>　·　<a href="README.en.md">English</a>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.ko.md">한국어</a>　·　<a href="README.es.md">Español</a>　·　<a href="README.fr.md">Français</a></sub></p>
 
-<p align="center"><strong>把想法，做成真正能运行的作品。</strong></p>
-
 <p align="center">
   <a href="https://github.com/BangCun555/Christmas-Snow-Town"><ins>查看精选项目 →</ins></a>
   &nbsp;·&nbsp;
