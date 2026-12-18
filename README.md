@@ -23,8 +23,8 @@
 <table>
   <tr>
     <td width="44%" valign="middle">
-      <a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/tag/v1.0.0">
-        <img src="https://img.shields.io/badge/ANDROID%20%2B%20WINDOWS-1.0.0_Release-202923?style=for-the-badge&logo=github&logoColor=9BDAB7" width="100%" alt="DynamicGIF Converter 1.0.0 release" />
+      <a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/tag/v0.1.1">
+        <img src="https://img.shields.io/badge/WINDOWS-0.1.1_Stable-202923?style=for-the-badge&logo=github&logoColor=9BDAB7" width="100%" alt="DynamicGIF Windows 0.1.1 stable release" />
       </a>
     </td>
     <td valign="middle">
