@@ -26,7 +26,7 @@
   <tr>
     <td width="44%" valign="middle">
       <a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/tag/v0.1.1">
-        <img src="https://img.shields.io/badge/WINDOWS-0.1.1_Stable-202923?style=for-the-badge&logo=github&logoColor=9BDAB7" width="100%" alt="DynamicGIF Windows 0.1.1 stable release" />
+        <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/dynamicgif-showcase.svg" width="100%" alt="DynamicGIF Windows 0.1.1 stable release" />
       </a>
     </td>
     <td valign="middle">
