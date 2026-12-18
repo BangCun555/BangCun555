@@ -23,31 +23,33 @@
 <table>
   <tr>
     <td width="44%" valign="middle">
-      <a href="https://github.com/BangCun555/Christmas-Snow-Town">
+      <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release">
         <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/christmas-snow-town.svg" width="100%" alt="Christmas Snow Town — winter game artwork" />
       </a>
     </td>
     <td valign="middle">
       <h3>Christmas Snow Town</h3>
-      <p><strong>HTML5 · Canvas · Cross-device</strong></p>
-      <p>以圣诞雪夜小镇为主题的休闲小游戏合集，适配手机、平板与桌面浏览器。</p>
+      <p><strong>HTML5 · Canvas · Electron · Android</strong></p>
+      <p>一款以圣诞雪夜与冬日小镇为主题的轻量休闲游戏。通过多个小游戏关卡，把节日氛围和简单、有趣的互动带到手机与电脑。</p>
       <p><sub>5 种玩法　·　25 个关卡　·　触控与键盘操作</sub></p>
-<a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="View source code" /></a>
-      <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/RELEASE-v1.0.0-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Download release v1.0.0" /></a>
+      <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release"><img src="https://img.shields.io/badge/DOWNLOAD-Official_Releases-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Official releases" /></a>
+      <a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/DEVELOPMENT-Private_Source-30363D?style=flat-square&logo=github&logoColor=white" alt="Private source repository" /></a>
     </td>
   </tr>
 </table>
 
-## Android Download
+## Christmas Snow Town · 游戏介绍与下载
+
+**Christmas Snow Town（圣诞雪镇）** 是一款以冬日圣诞小镇为主题的休闲小游戏合集。游戏采用 HTML5 Canvas 制作，提供多个轻量关卡，支持触控操作；桌面版本通过 Electron 封装。
+
+- **Android：** [下载 v1.2.0 APK](https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk)
+- **Windows x64：** 便携版已完成构建，正式发行文件正在整理中。
+- **统一发行页面：** [Christmas Snow Town Releases](https://github.com/BangCun555/Christmas-Snow-Town-Release/releases)
 
 <div align="center">
-  <p><strong>Christmas Snow Town · Android Edition</strong></p>
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk"><img src="https://img.shields.io/badge/DOWNLOAD-APK-202923?style=for-the-badge&logo=android&logoColor=9BDAB7" alt="Download Android APK" /></a>
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/OPEN_IN_BROWSER-↗-30363D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="在浏览器中打开发行页面" /></a>
+  <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases"><img src="https://img.shields.io/badge/OPEN-Official_Releases-202923?style=for-the-badge&logo=github&logoColor=9BDAB7" alt="Open official releases" /></a>
   <br />
-  <sub>如果无法直接下载，请打开发行页面，并尝试使用外部浏览器。</sub>
-  <br />
-  <sub>Official release · v1.0.0 · Android APK</sub>
+  <sub>Android APK available · Windows x64 build prepared</sub>
 </div>
 
 ## Stack & Tools
