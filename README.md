@@ -14,6 +14,30 @@
 
 ---
 
+<p align="center">
+  <a href="#-featured-project"><img src="https://img.shields.io/badge/🎮_看看作品-Explore-202923?style=for-the-badge" alt="Explore featured project" /></a>
+  <a href="#-little-interactions"><img src="https://img.shields.io/badge/✨_点这里-Discover-202923?style=for-the-badge" alt="Discover interactions" /></a>
+</p>
+
+## ✨ Little Interactions
+
+<p align="center"><sub>这里藏了几个小入口，点开看看。</sub></p>
+
+<details>
+  <summary>🌱 点我，看看一句小小的想法</summary>
+  <p>不必一开始就做得很厉害。先让想法运行起来，再一点一点把它变好。</p>
+</details>
+
+<details>
+  <summary>🛠️ 点我，看看我做项目时在意什么</summary>
+  <p>功能能不能真正使用、操作是否顺手、不同设备上是否好用。比起漂亮的介绍，我更愿意让作品自己说话。</p>
+</details>
+
+<details>
+  <summary>🎁 点我，打开一个项目入口</summary>
+  <p><a href="https://github.com/BangCun555/Christmas-Snow-Town">前往 Christmas Snow Town →</a></p>
+</details>
+
 ## 🧰 Tech Stack & Tools
 
 <p>
