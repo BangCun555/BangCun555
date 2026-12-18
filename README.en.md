@@ -8,7 +8,7 @@
   <a href="https://github.com/BangCun555"><img src="https://img.shields.io/badge/GITHUB-Profile-202923?style=flat-square&logo=github&logoColor=white" alt="GitHub profile" /></a>
 </p>
 
-<p align="center"><sub><a href="README.md">简体中文</a>　·　<strong>English</strong></sub></p>
+<p align="center"><sub><a href="README.md">简体中文</a>　·　<strong>English</strong>　·　<a href="README.ja.md">日本語</a>　·　<a href="README.ko.md">한국어</a>　·　<a href="README.es.md">Español</a>　·　<a href="README.fr.md">Français</a></sub></p>
 
 <p align="center"><strong>Turning ideas into things that actually work.</strong></p>
 
