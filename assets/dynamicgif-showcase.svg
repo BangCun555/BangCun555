@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">DynamicGIF Converter app showcase</title>
+<desc id="desc">A dark desktop application interface showing video cropping, GIF frame previews and export settings, with a phone preview.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a19"/><stop offset="1" stop-color="#202b2a"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8f3d4"/><stop offset="1" stop-color="#63cda5"/></linearGradient>
+  <linearGradient id="scene" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#273c48"/><stop offset=".55" stop-color="#d08c70"/><stop offset="1" stop-color="#f0c99a"/></linearGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".35"/></filter>
+  <clipPath id="preview"><rect x="104" y="238" width="628" height="354" rx="13"/></clipPath>
+</defs>
+<rect width="1200" height="760" rx="34" fill="url(#bg)"/>
+<circle cx="1050" cy="100" r="220" fill="#5ed0a2" opacity=".07"/>
+<circle cx="120" cy="700" r="230" fill="#f1a27b" opacity=".05"/>
+<text x="72" y="84" fill="#f2f7f4" font-family="Arial,sans-serif" font-size="39" font-weight="700">DynamicGIF <tspan fill="#91e0bb">Converter</tspan></text>
+<text x="74" y="122" fill="#9eb4aa" font-family="Arial,sans-serif" font-size="17" letter-spacing="3">CROP · RESIZE · EXPORT</text>
+<g filter="url(#shadow)">
+ <rect x="54" y="166" width="830" height="520" rx="22" fill="#172220" stroke="#3b5149" stroke-width="2"/>
+ <rect x="54" y="166" width="830" height="48" rx="22" fill="#263631"/>
+ <path d="M54 192h830v22H54z" fill="#263631"/>
+ <circle cx="83" cy="190" r="6" fill="#ed8c7d"/><circle cx="105" cy="190" r="6" fill="#e8c27c"/><circle cx="127" cy="190" r="6" fill="#8bd5a8"/>
+ <text x="158" y="196" fill="#d7e5dd" font-family="Arial,sans-serif" font-size="14">DynamicGIF Converter</text>
+ <rect x="76" y="228" width="684" height="374" rx="16" fill="#0d1514"/>
+ <g clip-path="url(#preview)">
+  <rect x="104" y="238" width="628" height="354" fill="url(#scene)"/>
+  <circle cx="590" cy="308" r="57" fill="#f7d5a1" opacity=".88"/>
+  <path d="M104 460 Q220 370 330 444T560 424T780 460V610H104Z" fill="#304d4a"/>
+  <path d="M104 505 Q240 420 350 500T600 475T780 505V610H104Z" fill="#1e3936"/>
+  <path d="M155 505l52-92 52 92zm110 0 42-72 42 72zm320 0 58-105 58 105z" fill="#e6e5d8" opacity=".9"/>
+  <rect x="104" y="238" width="628" height="354" fill="#0b1514" opacity=".10"/>
+  <rect x="226" y="294" width="380" height="222" rx="5" fill="none" stroke="#b8f3d4" stroke-width="3" stroke-dasharray="9 7"/>
+  <circle cx="226" cy="294" r="8" fill="#fff" stroke="#5cc99a" stroke-width="4"/><circle cx="606" cy="294" r="8" fill="#fff" stroke="#5cc99a" stroke-width="4"/>
+  <circle cx="226" cy="516" r="8" fill="#fff" stroke="#5cc99a" stroke-width="4"/><circle cx="606" cy="516" r="8" fill="#fff" stroke="#5cc99a" stroke-width="4"/>
+ </g>
+ <rect x="76" y="616" width="684" height="48" rx="11" fill="#24332e"/>
+ <g fill="#7f9a8d"><rect x="92" y="628" width="76" height="24" rx="5"/><rect x="178" y="628" width="76" height="24" rx="5"/><rect x="264" y="628" width="76" height="24" rx="5"/><rect x="350" y="628" width="76" height="24" rx="5"/></g>
+ <rect x="780" y="228" width="82" height="374" rx="13" fill="#24332e"/>
+ <text x="795" y="258" fill="#d8e7df" font-family="Arial,sans-serif" font-size="12" font-weight="700">EXPORT</text>
+ <rect x="794" y="276" width="54" height="34" rx="7" fill="#17221e" stroke="#476055"/>
+ <text x="804" y="298" fill="#d8e7df" font-family="Arial,sans-serif" font-size="11">GIF</text>
+ <text x="794" y="342" fill="#8da99b" font-family="Arial,sans-serif" font-size="10">WIDTH</text>
+ <rect x="794" y="352" width="54" height="30" rx="6" fill="#17221e"/>
+ <text x="805" y="372" fill="#d8e7df" font-family="Arial,sans-serif" font-size="11">480</text>
+ <text x="794" y="415" fill="#8da99b" font-family="Arial,sans-serif" font-size="10">FPS</text>
+ <rect x="794" y="425" width="54" height="30" rx="6" fill="#17221e"/>
+ <text x="810" y="445" fill="#d8e7df" font-family="Arial,sans-serif" font-size="11">15</text>
+ <rect x="790" y="526" width="62" height="43" rx="9" fill="url(#mint)"/>
+ <text x="802" y="552" fill="#10231b" font-family="Arial,sans-serif" font-size="11" font-weight="700">EXPORT</text>
+</g>
+<g filter="url(#shadow)">
+ <rect x="926" y="188" width="218" height="438" rx="34" fill="#0a1110" stroke="#59766a" stroke-width="3"/>
+ <rect x="940" y="207" width="190" height="400" rx="24" fill="#1a2924"/>
+ <rect x="1000" y="218" width="70" height="8" rx="4" fill="#496258"/>
+ <text x="958" y="265" fill="#eaf4ee" font-family="Arial,sans-serif" font-size="15" font-weight="700">GIF Preview</text>
+ <rect x="954" y="284" width="162" height="162" rx="13" fill="url(#scene)"/>
+ <circle cx="1075" cy="320" r="23" fill="#f7d5a1"/>
+ <path d="M954 390 Q1000 350 1040 388T1116 385V446H954Z" fill="#304d4a"/>
+ <path d="M954 414 Q1000 380 1040 412T1116 407V446H954Z" fill="#1e3936"/>
+ <rect x="954" y="462" width="162" height="8" rx="4" fill="#40564c"/>
+ <rect x="954" y="462" width="103" height="8" rx="4" fill="#8ee0b8"/>
+ <g fill="#b6d5c4"><rect x="954" y="489" width="46" height="42" rx="6"/><rect x="1009" y="489" width="46" height="42" rx="6"/><rect x="1064" y="489" width="52" height="42" rx="6"/></g>
+ <rect x="954" y="550" width="162" height="38" rx="10" fill="url(#mint)"/>
+ <text x="991" y="574" fill="#10231b" font-family="Arial,sans-serif" font-size="13" font-weight="700">SAVE GIF</text>
+</g>
+<text x="72" y="724" fill="#9db5a9" font-family="Arial,sans-serif" font-size="16">A simple workspace for turning clips into perfectly framed GIFs.</text>
+<text x="1128" y="724" text-anchor="end" fill="#6f9985" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">ANDROID  ·  WINDOWS</text>
+</svg>
