@@ -35,7 +35,7 @@
       <p>Une collection de mini-jeux décontractés dans un village de Noël enneigé, compatible avec les téléphones, les tablettes et les navigateurs de bureau.</p>
       <p><sub>5 modes de jeu　·　25 niveaux　·　Commandes tactiles et clavier</sub></p>
 <a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="View source code" /></a>
-      <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/RELEASE-v1.0.0-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Download release v1.0.0" /></a>
+      <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/RELEASE-v1.0.0-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Download release v1.0.0" /></a>
     </td>
   </tr>
 </table>
@@ -44,8 +44,8 @@
 
 <div align="center">
   <p><strong>Christmas Snow Town · Android Edition</strong></p>
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk"><img src="https://img.shields.io/badge/DOWNLOAD-APK-202923?style=for-the-badge&logo=android&logoColor=9BDAB7" alt="Télécharger l’APK Android" /></a>
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/OPEN_IN_BROWSER-↗-30363D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ouvrir la page de version dans le navigateur" /></a>
+  <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk"><img src="https://img.shields.io/badge/DOWNLOAD-APK-202923?style=for-the-badge&logo=android&logoColor=9BDAB7" alt="Télécharger l’APK Android" /></a>
+  <a href="https://github.com/BangCun555/Christmas-Snow-Town-Release/releases/tag/v1.2.0"><img src="https://img.shields.io/badge/OPEN_IN_BROWSER-↗-30363D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ouvrir la page de version dans le navigateur" /></a>
   <br />
   <sub>Si le téléchargement ne démarre pas, ouvre la page de version avec un navigateur externe.</sub>
   <br />
