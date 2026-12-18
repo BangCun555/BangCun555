@@ -30,11 +30,11 @@
     <td valign="middle">
       <h3>DynamicGIF Converter · 动态 GIF 转换工具</h3>
       <p><strong>Android · Windows · WebView</strong></p>
-      <p>正式完整版。支持选择本地视频或 GIF、调整输出尺寸、直接拖动预览画面四角裁剪，并将转换结果保存到相册。Windows 提供便携版。</p>
-      <p><sub>Android 6.0+（API 23）　·　正式版本 1.0.0</sub></p>
-      <p><strong>Android：</strong><a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/download/v1.0.0/mobile-android-debug.apk">下载 1.0.0 APK</a></p>
-      <p><strong>Windows：</strong><a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/download/v1.0.0/DynamicGIF-Windows-1.0.0.zip">下载 1.0.0 便携版 ZIP</a>（解压后运行 DynamicGIFConverter.exe；需要 Microsoft Edge WebView2 Runtime）。</p>
-      <p><a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/tag/v1.0.0">正式发行页面</a>　·　<a href="https://github.com/BangCun555/DynamicGIF-Converter-Release">公开发行仓库</a></p>
+      <p>支持选择本地视频或 GIF、调整输出尺寸、拖动预览画面四角裁剪，并导出 GIF。Android 与 Windows 分别使用独立发行版本。</p>
+      <p><sub>Android：1.0.0　·　Windows：0.1.1（已恢复至实机测试正常版本）</sub></p>
+      <p><strong>Android：</strong><a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/download/v1.0.0/mobile-android-debug.apk">下载 Android 1.0.0 APK</a></p>
+      <p><strong>Windows：</strong><a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/download/v0.1.1/DynamicGIF-Windows-0.1.1.2.zip">下载 Windows 0.1.1 便携版 ZIP</a>（解压后运行 DynamicGIFConverter.exe；需要 Microsoft Edge WebView2 Runtime）。</p>
+      <p><a href="https://github.com/BangCun555/DynamicGIF-Converter-Release/releases/tag/v0.1.1">Windows 0.1.1 发行页面</a>　·　<a href="https://github.com/BangCun555/DynamicGIF-Converter-Release">公开发行仓库</a></p>
     </td>
   </tr>
 </table>
