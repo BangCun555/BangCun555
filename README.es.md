@@ -49,11 +49,3 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 <p><sub>AI-assisted workflow　·　ChatGPT　·　Claude</sub></p>
-
-## GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BangCun555&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-  &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BangCun555&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages" />
-</p>
