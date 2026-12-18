@@ -40,6 +40,15 @@
   </tr>
 </table>
 
+## Android版ダウンロード
+
+<div align="center">
+  <p><strong>Christmas Snow Town · Android Edition</strong></p>
+  <a href="https://github.com/BangCun555/Christmas-Snow-Town/releases/download/v1.2.0/Christmas-Snow-Town-LinCheng-v1.2.apk"><img src="https://img.shields.io/badge/DOWNLOAD-APK-202923?style=for-the-badge&logo=android&logoColor=9BDAB7" alt="Android APKをダウンロード" /></a>
+  <br />
+  <sub>公式リリース · v1.0.0 · Android APK</sub>
+</div>
+
 ## 技術とツール
 
 <p>
