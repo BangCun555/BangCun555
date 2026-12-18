@@ -1,86 +1,90 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/profile-tree.svg" width="100%" alt="LinCheng — Independent Digital Builder" />
+  <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/profile-banner.svg" width="100%" alt="LinCheng — Independent Developer" />
 </div>
 
-<div align="center">
-  <a href="https://github.com/BangCun555?tab=repositories">PROJECTS</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/BangCun555/Christmas-Snow-Town">FEATURED GAME</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/BangCun555">GITHUB</a>
-</div>
+<p align="center">
+  <a href="https://github.com/BangCun555?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-Explore-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Explore projects" /></a>
+  <a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/FEATURED-Christmas_Snow_Town-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="Featured project" /></a>
+  <a href="https://github.com/BangCun555"><img src="https://img.shields.io/badge/PROFILE-GitHub-202923?style=flat-square&logo=github&logoColor=9BDAB7" alt="GitHub profile" /></a>
+</p>
 
-<br/>
-
-<div align="center">
-  <sub>INDEPENDENT DEVELOPER &nbsp; / &nbsp; DIGITAL BUILDER</sub>
-</div>
+<p align="center">
+  <strong>Independent Developer</strong> &nbsp;·&nbsp; Software &nbsp;·&nbsp; Web &nbsp;·&nbsp; Games
+</p>
 
 ---
 
-## About
+## 👋 About Me
 
-你好，我是 LinCheng。
+你好，我是 **LinCheng**。
 
-我喜欢把想法做成真正能运行、能使用的东西。我的兴趣主要在软件、网页和游戏开发，也会使用 AI 工具辅助编程、探索方案，以及搭建自动化工作流。
+我喜欢把一个想法从概念变成真正能运行的作品。目前主要尝试 **Web 开发、轻量级软件和游戏原型**，也会把 ChatGPT、Claude 等 AI 工具融入编程、研究和自动化流程。
 
-我更关注产品本身：问题有没有被解决，交互是否自然，细节是否经得起实际使用。
+比起堆砌技术名词，我更在意实际体验：功能是否可靠、交互是否自然，以及作品能不能在不同设备上顺畅使用。
 
-## Focus
+## 🧰 Tech Stack & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Canvas_API-202923?style=flat-square&logo=html5&logoColor=9BDAB7" alt="Canvas API" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+<p><sub><strong>AI-assisted workflow:</strong> ChatGPT · Claude</sub></p>
+
+## 🚀 Featured Project
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <strong>01 — Software</strong><br/>
-      实用工具、小型应用与产品原型
+    <td width="43%" valign="top">
+      <a href="https://github.com/BangCun555/Christmas-Snow-Town">
+        <img src="https://raw.githubusercontent.com/BangCun555/BangCun555/main/assets/christmas-snow-town.svg" width="100%" alt="Christmas Snow Town project artwork" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <strong>02 — Web</strong><br/>
-      HTML5、响应式界面与交互体验
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>03 — Game Development</strong><br/>
-      游戏机制、玩法原型与跨设备适配
-    </td>
-    <td width="50%" valign="top">
-      <strong>04 — Automation</strong><br/>
-      AI 辅助开发与重复流程自动化
+    <td valign="top">
+      <h3>Christmas Snow Town</h3>
+      <p><strong>Cross-device HTML5 mini-game collection</strong></p>
+      <p>一个以圣诞雪夜小镇为主题的休闲小游戏合集，采用 Canvas 绘制游戏画面，适配手机、平板和桌面浏览器。</p>
+      <ul>
+        <li>5 种玩法：雪橇送礼、雪球守卫、装饰消消乐、冰面驯鹿、铃铛节奏</li>
+        <li>共 25 个关卡</li>
+        <li>轻点与滑动操作，搭配雪夜场景和节日氛围</li>
+      </ul>
+      <a href="https://github.com/BangCun555/Christmas-Snow-Town"><img src="https://img.shields.io/badge/VIEW_SOURCE-181717?style=flat-square&logo=github&logoColor=white" alt="View source code" /></a>
     </td>
   </tr>
 </table>
 
-## Selected Work
+## 🎯 Areas of Interest
 
-### Christmas Snow Town
+| Area | What I Explore |
+|:--|:--|
+| **Web & UI** | 响应式页面、交互设计、跨设备体验 |
+| **Game Development** | Canvas 绘制、玩法机制、关卡与成长系统 |
+| **Software** | 轻量工具、实用功能、产品原型 |
+| **AI & Automation** | AI 辅助编程、工作流与重复任务自动化 |
 
-**Cross-device HTML5 game**
+## ⚙️ How I Build
 
-一款面向手机、平板和桌面浏览器的独立游戏项目，围绕生存挑战、回合推进和角色成长展开。
+<p align="center">
+  <strong>01&nbsp; Explore</strong> &nbsp; → &nbsp;
+  <strong>02&nbsp; Build</strong> &nbsp; → &nbsp;
+  <strong>03&nbsp; Test</strong> &nbsp; → &nbsp;
+  <strong>04&nbsp; Refine</strong>
+</p>
 
-- 自适应不同尺寸的屏幕
-- 随进程变化的敌人与挑战
-- 装备选择、成长系统和金币商店
+<p align="center"><sub>从实际问题出发，先做出可运行的版本，再通过测试持续改进。</sub></p>
 
-[View project](https://github.com/BangCun555/Christmas-Snow-Town)
+## 📊 GitHub Overview
 
-## Approach
-
-<div align="center">
-  <strong>Explore</strong> &nbsp; → &nbsp; <strong>Build</strong> &nbsp; → &nbsp; <strong>Test</strong> &nbsp; → &nbsp; <strong>Refine</strong>
-  <br/>
-  <sub>从问题出发，用可运行的成果验证想法，再持续打磨体验。</sub>
-</div>
-
-## GitHub Activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BangCun555&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=BangCun555&show_icons=true&hide_border=true&theme=transparent&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
   &nbsp;
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BangCun555&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" />
-</div>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BangCun555&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Top languages" />
+</p>
 
-<div align="center">
-  <sub>Curiosity keeps me moving. Building keeps me learning.</sub>
-</div>
+---
+
+<p align="center"><sub>Thanks for stopping by. Always learning, always building.</sub></p>
